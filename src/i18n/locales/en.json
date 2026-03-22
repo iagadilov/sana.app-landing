@@ -1,0 +1,132 @@
+{
+  "nav": {
+    "features": "Features",
+    "demo": "Try it",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "waitlist": "Join waitlist"
+  },
+  "hero": {
+    "title": "Food is not the enemy. It's a habit.",
+    "subtitle": "Sana helps you reach your goals — no guilt, no diets, no stress. Plus, we know exactly how many calories are in your favorite beshbarmak, manty, and samsa :)",
+    "cta": "I want to try it",
+    "note": "Free trial · No card required"
+  },
+  "features": {
+    "title": "Everything you need — nothing you don't",
+    "kzFood": "Kazakh dishes",
+    "kzFoodDesc": "Beshbarmak, manty, samsa, lagman — a food database no one else has",
+    "aiPhoto": "AI photo",
+    "aiPhotoDesc": "Snap a photo of your plate — Sana calculates the macros for you",
+    "diary": "Food diary",
+    "diaryDesc": "A simple tracker without the overwhelm. Breakfast, lunch, dinner, snack",
+    "goal": "Your goal",
+    "goalDesc": "Personalized calorie & macro targets using the Mifflin-St Jeor formula",
+    "insights": "Smart insights",
+    "insightsDesc": "AI suggests what you can improve — without judgment",
+    "barcode": "Barcode",
+    "barcodeDesc": "Scan products — instant results"
+  },
+  "howItWorks": {
+    "title": "3 steps to mindful eating",
+    "step1Title": "Calculate your target",
+    "step1Desc": "Enter your details — get a personalized calorie and macronutrient target",
+    "step2Title": "Log what you eat",
+    "step2Desc": "Add meals to your diary — progress updates instantly",
+    "step3Title": "Get insights",
+    "step3Desc": "AI analyzes your nutrition and suggests what to improve"
+  },
+  "demo": {
+    "title": "Try it right now",
+    "subtitle": "No sign-up needed — just see how it works",
+    "gender": "Gender",
+    "male": "Male",
+    "female": "Female",
+    "age": "Age",
+    "height": "Height (cm)",
+    "weight": "Weight (kg)",
+    "activity": "Activity",
+    "activityLevels": {
+      "sedentary": "Sedentary",
+      "light": "Light",
+      "moderate": "Moderate",
+      "active": "Active",
+      "veryActive": "Very active"
+    },
+    "goalLabel": "Goal",
+    "goals": {
+      "lose": "Lose weight",
+      "maintain": "Maintain",
+      "gain": "Gain weight"
+    },
+    "calculate": "Calculate",
+    "yourNorm": "Your target",
+    "kcal": "kcal",
+    "protein": "Protein",
+    "fat": "Fat",
+    "carbs": "Carbs",
+    "grams": "g",
+    "nextStep": "Now build your day →",
+    "overLimit": "A bit over the target — no big deal :)",
+    "withinLimit": "Great balance!",
+    "diaryTitle": "Build your day",
+    "added": "Added",
+    "demoCta": "Want this every day? Join the waitlist",
+    "backToCalculator": "← Back to calculator"
+  },
+  "pricing": {
+    "title": "Simple pricing, no surprises",
+    "free": "Free",
+    "pro": "Pro",
+    "popular": "Popular",
+    "diaryFeature": "Food diary",
+    "customFood": "Add your own food",
+    "history7": "7 days",
+    "historyUnlimited": "Unlimited",
+    "history": "History",
+    "barcode3": "3/day",
+    "barcodeUnlimited": "Unlimited",
+    "barcodeFeature": "Scan barcodes",
+    "photoAi": "Snap a photo — we count for you",
+    "mealPlan": "We'll build your ideal meal plan",
+    "weeklyCheck": "Weekly check-ins",
+    "exportData": "Export your data",
+    "priceMonthly": "2,490 KZT/mo",
+    "priceYearly": "15,990 KZT/yr",
+    "savings": "save 40%",
+    "note": "Final prices. No hidden fees."
+  },
+  "testimonials": {
+    "title": "First impressions from beta testers",
+    "t1Name": "Aigerim, 24",
+    "t1Quote": "Finally an app that knows what beshbarmak is. No more entering every ingredient by hand",
+    "t2Name": "Daniyar, 28",
+    "t2Quote": "I thought trackers were for fitness freaks. Sana just helps me understand what I eat. No pressure",
+    "t3Name": "Madina, 31",
+    "t3Quote": "In one week I realized I wasn't getting enough protein. Didn't go on a diet — just started choosing more mindfully"
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "q1": "Is Sana just another diet?",
+    "a1": "No. We don't tell you what to eat or what not to. Sana helps you see the full picture — you make the decisions",
+    "q2": "Do you have Kazakh dishes in the database?",
+    "a2": "Yes, 50+ dishes: beshbarmak, manty, samsa, lagman, plov, baursak, and more. We're adding constantly",
+    "q3": "Does the free version actually work?",
+    "a3": "Full food diary, custom food, barcodes — all free. Pro adds AI and unlimited access",
+    "q4": "When is the launch?",
+    "a4": "Soon. Join the waitlist — you'll be the first to know",
+    "q5": "Is my data safe?",
+    "a5": "Yes, everything is stored on secure servers. We never sell data to third parties"
+  },
+  "finalCta": {
+    "title": "Ready to start?",
+    "subtitle": "Join the waitlist — be among the first to try Sana",
+    "cta": "I want to try it"
+  },
+  "footer": {
+    "telegram": "Telegram bot",
+    "instagram": "Instagram",
+    "privacy": "Privacy policy",
+    "copyright": "© 2026 Sana. Made in Kazakhstan 🇰🇿"
+  }
+}
